@@ -15,13 +15,12 @@ function page(sites) {
   const cards = sites
     .map((site) => {
       const meta = site.meta;
-      const href = `https://${meta.slug}.${domain}`;
       return `    <article>
       <p class="status">${escapeHtml(meta.status)}</p>
       <h2>${escapeHtml(meta.name)}</h2>
       <p class="category">${escapeHtml(meta.category)}</p>
       <p>${escapeHtml(meta.description)}</p>
-      <p><a href="${escapeHtml(href)}">${escapeHtml(meta.slug)}.${domain}</a></p>
+      <p><a href="/sites/${escapeHtml(meta.slug)}/" data-site="${escapeHtml(meta.slug)}">${escapeHtml(meta.slug)}.${domain}</a></p>
     </article>`;
     })
     .join("\n");
@@ -50,6 +49,13 @@ function page(sites) {
     <p class="lead">Internal directory of client preview sites. ${sites.length} registered.</p>
 ${body}
   </main>
+  <script>
+    if (/\\.ethrfold\\.com$/.test(location.hostname)) {
+      document.querySelectorAll("[data-site]").forEach(function (link) {
+        link.href = "https://" + link.getAttribute("data-site") + ".ethrfold.com/";
+      });
+    }
+  </script>
 </body>
 </html>
 `;

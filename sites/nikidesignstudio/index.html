@@ -3,7 +3,9 @@
   <head>
     <script data-finish="routes">(function(){
 var home=location.pathname;
-if(home!=="/"&&!/\/index\.html$/.test(home)){home="/";history.replaceState(null,"","/"+location.hash);}
+var nest=home.match(/^\/sites\/([a-z0-9-]+)(\/|$)/);
+if(nest){home="/sites/"+nest[1]+"/";if(location.pathname!==home)history.replaceState(null,"",home+location.hash);}
+else if(home!=="/"&&!/\/index\.html$/.test(home)){home="/";history.replaceState(null,"","/"+location.hash);}
 var P=history.pushState,R=history.replaceState;
 function ok(u){if(u==null)return true;try{return new URL(u,location.href).pathname===home}catch(e){return false}}
 history.pushState=function(s,t,u){if(ok(u))return P.apply(history,arguments)};

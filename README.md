@@ -124,6 +124,7 @@ The copied Niki folder does not include its own `vercel.json`. Vercel only reads
 
 ## 8. Troubleshooting
 
+- The `*.vercel.app` address is one host. Open `/sites/<slug>/` there. `name.ethrfold.com` works after the domain and `*.ethrfold.com` are added. If every path redirects to `vercel.com/sso-api`, Deployment Protection is on: the project setting Vercel Authentication must be off for a client to open the link.
 - Subdomain shows the directory page: a root `index.html` was added. Remove it. The directory belongs in `showcase/index.html`.
 - Styles 404 on the subdomain: the rewrite for paths that contain a dot is missing or the file is not under `sites/<slug>/`. Check with `curl -sI` on `/theme.css`.
 - New site 404s: the folder name, `site.json` slug and subdomain must be the same, and `npm run build` must have passed.

@@ -25,8 +25,15 @@
       <h2>Niki Design Studio</h2>
       <p class="category">Print studio</p>
       <p>Print, embroidery and stamp studio in Gjakovë.</p>
-      <p><a href="https://nikidesignstudio.ethrfold.com">nikidesignstudio.ethrfold.com</a></p>
+      <p><a href="/sites/nikidesignstudio/" data-site="nikidesignstudio">nikidesignstudio.ethrfold.com</a></p>
     </article>
   </main>
+  <script>
+    if (/\.ethrfold\.com$/.test(location.hostname)) {
+      document.querySelectorAll("[data-site]").forEach(function (link) {
+        link.href = "https://" + link.getAttribute("data-site") + ".ethrfold.com/";
+      });
+    }
+  </script>
 </body>
 </html>
