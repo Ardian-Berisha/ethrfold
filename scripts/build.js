@@ -62,10 +62,18 @@ function main() {
     process.exit(1);
   }
   const sites = readSites().map(loadSite);
-  const dest = path.join(root, "showcase");
-  fs.mkdirSync(dest, { recursive: true });
-  fs.writeFileSync(path.join(dest, "index.html"), page(sites));
-  console.log(`wrote showcase/index.html (${sites.length} site${sites.length === 1 ? "" : "s"})`);
+  const html = page(sites);
+  const showcase = path.join(root, "showcase");
+  fs.mkdirSync(showcase, { recursive: true });
+  fs.writeFileSync(path.join(showcase, "index.html"), html);
+
+  const pub = path.join(root, "public");
+  fs.rmSync(pub, { recursive: true, force: true });
+  fs.cpSync(path.join(root, "sites"), path.join(pub, "sites"), { recursive: true });
+  fs.mkdirSync(path.join(pub, "showcase"), { recursive: true });
+  fs.writeFileSync(path.join(pub, "showcase", "index.html"), html);
+  fs.copyFileSync(path.join(root, "404.html"), path.join(pub, "404.html"));
+  console.log(`wrote public/ (${sites.length} site${sites.length === 1 ? "" : "s"})`);
 }
 
 if (require.main === module) main();

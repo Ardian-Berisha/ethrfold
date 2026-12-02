@@ -45,7 +45,7 @@ npm run build
 npm run list
 ```
 
-`build` checks every site, then rewrites `showcase/index.html` from the `site.json` files. Do not edit that file by hand.
+`build` checks every site, rewrites `showcase/index.html` from the `site.json` files, and copies the sites into `public/` for Vercel. `public/` is not committed. Do not edit `showcase/index.html` by hand.
 
 ## 3. Run it locally
 
@@ -85,7 +85,7 @@ One project for the whole repository.
 | Root directory | repository root |
 | Framework preset | Other |
 | Build command | `npm run build` |
-| Output directory | `.` |
+| Output directory | `public` |
 | Install command | empty |
 
 Domains to add, by hand, in the Vercel project:
