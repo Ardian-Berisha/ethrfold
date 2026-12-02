@@ -1,0 +1,32 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.ethrfold.com" }],
+      "destination": "https://ethrfold.com/:path*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "(?<site>[a-z0-9-]+)\\.ethrfold\\.com" }],
+      "destination": "/sites/:site/index.html"
+    },
+    {
+      "source": "/:file(.*\\..*)",
+      "has": [{ "type": "host", "value": "(?<site>[a-z0-9-]+)\\.ethrfold\\.com" }],
+      "destination": "/sites/:site/:file"
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "(?<site>[a-z0-9-]+)\\.ethrfold\\.com" }],
+      "destination": "/sites/:site/index.html"
+    },
+    { "source": "/", "destination": "/showcase/index.html" },
+    { "source": "/:path*", "destination": "/showcase/index.html" }
+  ]
+}

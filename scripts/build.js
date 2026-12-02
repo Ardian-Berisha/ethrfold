@@ -1,0 +1,71 @@
+const fs = require("fs");
+const path = require("path");
+const { root, domain, readSites, loadSite } = require("./sites");
+const { validate } = require("./validate-sites");
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function page(sites) {
+  const cards = sites
+    .map((site) => {
+      const meta = site.meta;
+      const href = `https://${meta.slug}.${domain}`;
+      return `    <article>
+      <p class="status">${escapeHtml(meta.status)}</p>
+      <h2>${escapeHtml(meta.name)}</h2>
+      <p class="category">${escapeHtml(meta.category)}</p>
+      <p>${escapeHtml(meta.description)}</p>
+      <p><a href="${escapeHtml(href)}">${escapeHtml(meta.slug)}.${domain}</a></p>
+    </article>`;
+    })
+    .join("\n");
+  const body = cards || "    <p>No sites registered.</p>";
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Ethrfold previews</title>
+  <style>
+    body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #1b2944; background: #f6f7f4; }
+    main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    h1 { font-size: 1.75rem; margin: 0 0 0.25rem; }
+    .lead { margin: 0 0 2rem; color: #3d4a63; }
+    article { background: #fff; border: 1px solid #d9ddd4; border-radius: 8px; padding: 1.25rem 1.25rem 0.5rem; margin: 0 0 1rem; }
+    h2 { font-size: 1.25rem; margin: 0.15rem 0; }
+    .status { margin: 0; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.75rem; color: #3d6b4f; }
+    .category { margin: 0; color: #3d4a63; }
+    a { color: #1b2944; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ethrfold previews</h1>
+    <p class="lead">Internal directory of client preview sites. ${sites.length} registered.</p>
+${body}
+  </main>
+</body>
+</html>
+`;
+}
+
+function main() {
+  const errors = validate();
+  if (errors.length) {
+    for (const error of errors) console.error(error);
+    process.exit(1);
+  }
+  const sites = readSites().map(loadSite);
+  const dest = path.join(root, "showcase");
+  fs.mkdirSync(dest, { recursive: true });
+  fs.writeFileSync(path.join(dest, "index.html"), page(sites));
+  console.log(`wrote showcase/index.html (${sites.length} site${sites.length === 1 ? "" : "s"})`);
+}
+
+if (require.main === module) main();
