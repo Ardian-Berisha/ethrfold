@@ -1,0 +1,416 @@
+{
+  "source_url": "",
+  "platform": "framer",
+  "template_name": "Klimatizimi",
+  "category": "09. Professional Services",
+  "folder": "09. Professional Services/Site-Heatfix",
+  "breakdown": "breakdown.md",
+  "title": "Klimatizimi - Local Business Template",
+  "fetched_at": "2026-12-01T22:47:55+00:00",
+  "sections": [
+    {
+      "file": "sections/framer-ialqv-desktop.html",
+      "tag": "section",
+      "class": "framer-iALQv framer-1018jq1 framer-v-1018jq1"
+    },
+    {
+      "file": "sections/framer-ialqv-tablet.html",
+      "tag": "section",
+      "class": "framer-iALQv framer-1018jq1 framer-v-f4b7pi"
+    },
+    {
+      "file": "sections/ssr-variant.html",
+      "tag": "div",
+      "class": "ssr-variant hidden-bc7232"
+    },
+    {
+      "file": "sections/ssr-variant-2.html",
+      "tag": "div",
+      "class": "ssr-variant hidden-ef96u4 hidden-nc9s7i"
+    },
+    {
+      "file": "sections/framer-lll9qr.html",
+      "tag": "section",
+      "class": "framer-lll9qr"
+    },
+    {
+      "file": "sections/framer-qj5ku9.html",
+      "tag": "section",
+      "class": "framer-qj5ku9"
+    },
+    {
+      "file": "sections/framer-h6o080.html",
+      "tag": "section",
+      "class": "framer-h6o080"
+    },
+    {
+      "file": "sections/framer-atbboe.html",
+      "tag": "section",
+      "class": "framer-atbboe"
+    },
+    {
+      "file": "sections/framer-1xdx6e4.html",
+      "tag": "section",
+      "class": "framer-1xdx6e4"
+    },
+    {
+      "file": "sections/framer-1upn7bu.html",
+      "tag": "section",
+      "class": "framer-1upn7bu"
+    },
+    {
+      "file": "sections/framer-1manzs.html",
+      "tag": "section",
+      "class": "framer-1manzs"
+    },
+    {
+      "file": "sections/div.html",
+      "tag": "div",
+      "class": ""
+    },
+    {
+      "file": "sections/framer-1rk8oyb.html",
+      "tag": "div",
+      "class": "framer-1rk8oyb"
+    },
+    {
+      "file": "sections/framer-c3w8o-desktop.html",
+      "tag": "section",
+      "class": "framer-C3w8o framer-PIOQs framer-NuCAO framer-pJHai framer-1rj7iut framer-v-1rj7iut"
+    },
+    {
+      "file": "sections/framer-c3w8o-tablet.html",
+      "tag": "section",
+      "class": "framer-C3w8o framer-PIOQs framer-NuCAO framer-pJHai framer-1rj7iut framer-v-157eeuw"
+    },
+    {
+      "file": "sections/framer-c3w8o-phone.html",
+      "tag": "section",
+      "class": "framer-C3w8o framer-PIOQs framer-NuCAO framer-pJHai framer-1rj7iut framer-v-xc2ss5"
+    },
+    {
+      "file": "sections/ssr-variant-3.html",
+      "tag": "div",
+      "class": "ssr-variant hidden-bc7232"
+    },
+    {
+      "file": "sections/ssr-variant-4.html",
+      "tag": "div",
+      "class": "ssr-variant hidden-ef96u4 hidden-nc9s7i"
+    },
+    {
+      "file": "sections/div-2.html",
+      "tag": "div",
+      "class": ""
+    },
+    {
+      "file": "sections/framer-6jwyo.html",
+      "tag": "a",
+      "class": "framer-6jWyo framer-n0ccwk framer-v-n0ccwk framer-bmpgw8 __framer-badge"
+    },
+    {
+      "file": "sections/div-3.html",
+      "tag": "div",
+      "class": ""
+    }
+  ],
+  "tree": [
+    {
+      "type": "wrap",
+      "tag": "div",
+      "class": "",
+      "open": "<div id=\"main\" data-framer-hydrate-v2=\"{&quot;routeId&quot;:&quot;augiA20Il&quot;,&quot;localeId&quot;:&quot;default&quot;,&quot;breakpoints&quot;:[{&quot;hash&quot;:&quot;72rtr7&quot;,&quot;mediaQuery&quot;:&quot;(min-width: 1200px)&quot;},{&quot;hash&quot;:&quot;1uxabmv&quot;,&quot;mediaQuery&quot;:&quot;(min-width: 768px) and (max-width: 1199px)&quot;},{&quot;hash&quot;:&quot;mxtfsu&quot;,&quot;mediaQuery&quot;:&quot;(max-width: 767px)&quot;},{&quot;hash&quot;:&quot;ef96u4&quot;,&quot;mediaQuery&quot;:&quot;(min-width: 1200px)&quot;},{&quot;hash&quot;:&quot;nc9s7i&quot;,&quot;mediaQuery&quot;:&quot;(min-width: 768px) and (max-width: 1199.98px)&quot;},{&quot;hash&quot;:&quot;bc7232&quot;,&quot;mediaQuery&quot;:&quot;(max-width: 767.98px)&quot;}]}\" data-framer-ssr-released-at=\"2026-03-02T09:12:44.245Z\" data-framer-page-optimized-at=\"2026-03-04T03:37:31.098Z\" data-framer-generated-page>",
+      "close": "</div>",
+      "children": [
+        {
+          "type": "wrap",
+          "tag": "div",
+          "class": "framer-gLmHi framer-ef96u4",
+          "open": "<div class=\"framer-gLmHi framer-ef96u4\" data-layout-template=\"true\" style=\"min-height:100vh;width:auto\">",
+          "close": "</div>",
+          "children": [
+            {
+              "type": "wrap",
+              "tag": "div",
+              "class": "framer-1x43ocp-container hidden-bc7232",
+              "open": "<div class=\"framer-1x43ocp-container hidden-bc7232\">",
+              "close": "</div>",
+              "children": [
+                {
+                  "type": "wrap",
+                  "tag": "div",
+                  "class": "ssr-variant hidden-nc9s7i",
+                  "open": "<div class=\"ssr-variant hidden-nc9s7i\">",
+                  "close": "</div>",
+                  "children": [
+                    {
+                      "type": "block",
+                      "file": "sections/framer-ialqv-desktop.html",
+                      "tag": "section",
+                      "class": "framer-iALQv framer-1018jq1 framer-v-1018jq1"
+                    }
+                  ]
+                },
+                {
+                  "type": "wrap",
+                  "tag": "div",
+                  "class": "ssr-variant hidden-ef96u4 hidden-bc7232",
+                  "open": "<div class=\"ssr-variant hidden-ef96u4 hidden-bc7232\">",
+                  "close": "</div>",
+                  "children": [
+                    {
+                      "type": "block",
+                      "file": "sections/framer-ialqv-tablet.html",
+                      "tag": "section",
+                      "class": "framer-iALQv framer-1018jq1 framer-v-f4b7pi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "file": "sections/ssr-variant.html",
+              "tag": "div",
+              "class": "ssr-variant hidden-bc7232"
+            },
+            {
+              "type": "block",
+              "file": "sections/ssr-variant-2.html",
+              "tag": "div",
+              "class": "ssr-variant hidden-ef96u4 hidden-nc9s7i"
+            },
+            {
+              "type": "wrap",
+              "tag": "div",
+              "class": "framer-r8dz8 framer-BrLec framer-zAD8f framer-Gy1Ot framer-PIOQs framer-pJHai framer-72rtr7",
+              "open": "<div data-framer-root class=\"framer-r8dz8 framer-BrLec framer-zAD8f framer-Gy1Ot framer-PIOQs framer-pJHai framer-72rtr7\" style=\"min-height:100vh;width:auto;display:contents\">",
+              "close": "</div>",
+              "children": [
+                {
+                  "type": "block",
+                  "file": "sections/framer-lll9qr.html",
+                  "tag": "section",
+                  "class": "framer-lll9qr"
+                },
+                {
+                  "type": "block",
+                  "file": "sections/framer-qj5ku9.html",
+                  "tag": "section",
+                  "class": "framer-qj5ku9"
+                },
+                {
+                  "type": "block",
+                  "file": "sections/framer-h6o080.html",
+                  "tag": "section",
+                  "class": "framer-h6o080"
+                },
+                {
+                  "type": "block",
+                  "file": "sections/framer-atbboe.html",
+                  "tag": "section",
+                  "class": "framer-atbboe"
+                },
+                {
+                  "type": "block",
+                  "file": "sections/framer-1xdx6e4.html",
+                  "tag": "section",
+                  "class": "framer-1xdx6e4"
+                },
+                {
+                  "type": "block",
+                  "file": "sections/framer-1upn7bu.html",
+                  "tag": "section",
+                  "class": "framer-1upn7bu"
+                },
+                {
+                  "type": "block",
+                  "file": "sections/framer-1manzs.html",
+                  "tag": "section",
+                  "class": "framer-1manzs"
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "file": "sections/div.html",
+              "tag": "div",
+              "class": ""
+            },
+            {
+              "type": "block",
+              "file": "sections/framer-1rk8oyb.html",
+              "tag": "div",
+              "class": "framer-1rk8oyb"
+            },
+            {
+              "type": "wrap",
+              "tag": "div",
+              "class": "ssr-variant hidden-bc7232",
+              "open": "<div class=\"ssr-variant hidden-bc7232\">",
+              "close": "</div>",
+              "children": [
+                {
+                  "type": "wrap",
+                  "tag": "div",
+                  "class": "framer-x7fgna-container",
+                  "open": "<div class=\"framer-x7fgna-container\">",
+                  "close": "</div>",
+                  "children": [
+                    {
+                      "type": "wrap",
+                      "tag": "div",
+                      "class": "ssr-variant hidden-nc9s7i",
+                      "open": "<div class=\"ssr-variant hidden-nc9s7i\">",
+                      "close": "</div>",
+                      "children": [
+                        {
+                          "type": "block",
+                          "file": "sections/framer-c3w8o-desktop.html",
+                          "tag": "section",
+                          "class": "framer-C3w8o framer-PIOQs framer-NuCAO framer-pJHai framer-1rj7iut framer-v-1rj7iut"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "wrap",
+                      "tag": "div",
+                      "class": "ssr-variant hidden-ef96u4",
+                      "open": "<div class=\"ssr-variant hidden-ef96u4\">",
+                      "close": "</div>",
+                      "children": [
+                        {
+                          "type": "block",
+                          "file": "sections/framer-c3w8o-tablet.html",
+                          "tag": "section",
+                          "class": "framer-C3w8o framer-PIOQs framer-NuCAO framer-pJHai framer-1rj7iut framer-v-157eeuw"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "wrap",
+              "tag": "div",
+              "class": "ssr-variant hidden-ef96u4 hidden-nc9s7i",
+              "open": "<div class=\"ssr-variant hidden-ef96u4 hidden-nc9s7i\">",
+              "close": "</div>",
+              "children": [
+                {
+                  "type": "wrap",
+                  "tag": "div",
+                  "class": "framer-x7fgna-container",
+                  "open": "<div class=\"framer-x7fgna-container\">",
+                  "close": "</div>",
+                  "children": [
+                    {
+                      "type": "block",
+                      "file": "sections/framer-c3w8o-phone.html",
+                      "tag": "section",
+                      "class": "framer-C3w8o framer-PIOQs framer-NuCAO framer-pJHai framer-1rj7iut framer-v-xc2ss5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "file": "sections/ssr-variant-3.html",
+              "tag": "div",
+              "class": "ssr-variant hidden-bc7232"
+            },
+            {
+              "type": "block",
+              "file": "sections/ssr-variant-4.html",
+              "tag": "div",
+              "class": "ssr-variant hidden-ef96u4 hidden-nc9s7i"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "file": "sections/div-2.html",
+          "tag": "div",
+          "class": ""
+        }
+      ]
+    },
+    {
+      "type": "wrap",
+      "tag": "div",
+      "class": "",
+      "open": "<div id=\"__framer-badge-container\">",
+      "close": "</div>",
+      "children": [
+        {
+          "type": "block",
+          "file": "sections/framer-6jwyo.html",
+          "tag": "a",
+          "class": "framer-6jWyo framer-n0ccwk framer-v-n0ccwk framer-bmpgw8 __framer-badge"
+        }
+      ]
+    },
+    {
+      "type": "block",
+      "file": "sections/div-3.html",
+      "tag": "div",
+      "class": ""
+    }
+  ],
+  "same_site_links": [
+    "/"
+  ],
+  "pages": [
+    "/"
+  ],
+  "remote_left": [
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/searchIndex-KxvjMU1EIkC5.json",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/searchIndex-jX84RAim0YfT.json",
+    "https://fonts.gstatic.com",
+    "",
+    "https://maps.app.goo.gl/3rNqncWTCpR8Ffze7",
+    "https://www.Skype.com",
+    "https://www.Facebook.com",
+    "https://www.x.com",
+    "https://www.framer.com",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/react.DE1eahzv.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/rolldown-runtime.myuD9Iuq.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/motion.CeqpqjU6.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/framer.zh5Nw3Cj.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/Ly3Wf8fmO.DLyUQvWw.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/shared-lib.DOkcKk5_.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/Wg7nAbSFh.CY1K3BOt.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/fwZ9NsRZE.DWMcLvo7.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/AtDQxi1bO.DZQvon4z.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/pgZPP8bhH.D2Xlewlq.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/iI73PeEpw.DCruiHqn.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/VCTHvseb6.BkILgbKn.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/CKbihVgg7.D7VmqAcV.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/ajXyL7J3f.oZzEahuM.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/Ue_FYBFpBzJzw4fpb8mRjkvdYwIIpEUTf8x1NfKUZEo.C2xR7Rgj.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/FB4DkxAwj.BechYAhj.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/VCTHvseb6.CwDHN8aa.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/r7RxdYIng.vwb0dV_M.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/Hero.B5RzWrYF.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/Z3Ejf8DTl.BtMkzrZi.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/RXRKD2bc5.rVKx6dpa.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/i0sgLXf7W.DTaHm06x.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/AnimatedCounter.BDl5pn3_.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/augiA20Il.DqvxDlrp.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/iysBjrv98.BlWxxg57.mjs",
+    "https://framerusercontent.com/sites/4JNCDJEgBgQ6TostF1yUR9/JuXJFqkrb.BSCtS8vE.mjs",
+    "http://www.w3.org/2000/svg&quot",
+    "https://fonts.gstatic.com/s/figtree/v7/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_eYR15bwkEU4HTy.woff2",
+    "https://fonts.gstatic.com/s/figtree/v7/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_ehR15bwkEU4HTy.woff2",
+    "https://fonts.gstatic.com/s/figtree/v7/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_dNQF5bwkEU4HTy.woff2",
+    "https://fonts.gstatic.com/s/figtree/v7/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_fWR15bwkEU4HTy.woff2",
+    "https://fonts.gstatic.com/s/figtree/v7/_Xm9-HUzqDCFdgfMm4GnA4aZFrUvtOK3Ax8ayEA25WTybO8.woff2",
+    "https://fonts.gstatic.com/s/figtree/v7/_Xm9-HUzqDCFdgfMm4GnA4aZFrUvtOK3A2gayEA25WTybO8.woff2",
+    "https://fonts.gstatic.com/s/figtree/v7/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_d_QF5bwkEU4HTy.woff2",
+    "http://www.w3.org/2000/svg%22"
+  ],
+  "asset_count": 108,
+  "js_count": 1
+}

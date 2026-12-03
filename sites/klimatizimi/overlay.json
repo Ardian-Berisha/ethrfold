@@ -1,0 +1,760 @@
+{
+  "schema": "display_overlay_v1",
+  "template": "C:\\Users\\ardid\\OneDrive\\Desktop\\work\\builder\\Scrapper\\sites\\09. Professional Services\\Site-Heatfix",
+  "items": {
+    "page/text/0": {
+      "action": "replace",
+      "value": "Klimatizimi - Local Business Template"
+    },
+    "ssr-variant/text/111": {
+      "action": "remove"
+    },
+    "ssr-variant/text/117": {
+      "action": "remove"
+    },
+    "ssr-variant/text/123": {
+      "action": "remove"
+    },
+    "ssr-variant/text/125": {
+      "action": "replace",
+      "value": "Why Choose Klimatizimi Services?"
+    },
+    "ssr-variant/text/127": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration for homes and buildings in Gjilan."
+    },
+    "ssr-variant/text/131": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration for homes and buildings in Gjilan."
+    },
+    "ssr-variant/text/134": {
+      "action": "replace",
+      "value": "Why Choose Klimatizimi Services?"
+    },
+    "ssr-variant/text/136": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration for homes and buildings in Gjilan."
+    },
+    "ssr-variant/text/155": {
+      "action": "remove"
+    },
+    "ssr-variant/text/158": {
+      "action": "remove"
+    },
+    "ssr-variant/text/161": {
+      "action": "remove"
+    },
+    "ssr-variant/text/164": {
+      "action": "remove"
+    },
+    "ssr-variant/text/167": {
+      "action": "remove"
+    },
+    "ssr-variant/text/170": {
+      "action": "remove"
+    },
+    "ssr-variant/text/172": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration in Gjilan."
+    },
+    "ssr-variant/text/181": {
+      "action": "replace",
+      "value": "\u00a9 2025 Klimatizimi. All Rights Reserved."
+    },
+    "ssr-variant/text/183": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration in Gjilan."
+    },
+    "ssr-variant/text/192": {
+      "action": "replace",
+      "value": "\u00a9 2025 Klimatizimi. All Rights Reserved."
+    },
+    "ssr-variant/text/194": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration in Gjilan."
+    },
+    "ssr-variant/text/203": {
+      "action": "replace",
+      "value": "\u00a9 2025 Klimatizimi. All Rights Reserved."
+    },
+    "framer-C3w8o/text/2": {
+      "action": "replace",
+      "value": "Lidhja e Prizrenit 145, Gjilan"
+    },
+    "framer-C3w8o/text/4": {
+      "action": "replace",
+      "value": "klimatizimi1@gmail.com"
+    },
+    "framer-C3w8o/text/14": {
+      "action": "replace",
+      "value": "Lidhja e Prizrenit 145, Gjilan"
+    },
+    "framer-C3w8o/text/16": {
+      "action": "replace",
+      "value": "klimatizimi1@gmail.com"
+    },
+    "framer-C3w8o/text/26": {
+      "action": "replace",
+      "value": "Lidhja e Prizrenit 145, Gjilan"
+    },
+    "framer-C3w8o/text/28": {
+      "action": "replace",
+      "value": "klimatizimi1@gmail.com"
+    },
+    "framer-6jWyo/text/0": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/0": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/1": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/2": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/3": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/4": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/5": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/6": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/7": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/8": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/9": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/10": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/11": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/12": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/13": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/14": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/15": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/16": {
+      "action": "remove"
+    },
+    "framer-iALQv/text/17": {
+      "action": "remove"
+    },
+    "ssr-variant/text/9": {
+      "action": "remove"
+    },
+    "ssr-variant/text/10": {
+      "action": "remove"
+    },
+    "ssr-variant/text/11": {
+      "action": "remove"
+    },
+    "ssr-variant/text/12": {
+      "action": "remove"
+    },
+    "ssr-variant/text/13": {
+      "action": "remove"
+    },
+    "ssr-variant/text/14": {
+      "action": "remove"
+    },
+    "ssr-variant/text/16": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration"
+    },
+    "ssr-variant/text/17": {
+      "action": "replace",
+      "value": "Klimatizimi works on heating, ventilation, and water filtration in Gjilan, including heat pumps and air-conditioning service."
+    },
+    "ssr-variant/text/20": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration"
+    },
+    "ssr-variant/text/21": {
+      "action": "replace",
+      "value": "Klimatizimi works on heating, ventilation, and water filtration in Gjilan, including heat pumps and air-conditioning service."
+    },
+    "ssr-variant/text/23": {
+      "action": "replace",
+      "value": "How to reach Klimatizimi"
+    },
+    "ssr-variant/text/24": {
+      "action": "replace",
+      "value": "How to reach Klimatizimi"
+    },
+    "ssr-variant/text/25": {
+      "action": "replace",
+      "value": "Call the workshop"
+    },
+    "ssr-variant/text/26": {
+      "action": "replace",
+      "value": "Phone +383 44 421 621 for heating, ventilation, and filtration in Gjilan."
+    },
+    "ssr-variant/text/27": {
+      "action": "replace",
+      "value": "Call the workshop"
+    },
+    "ssr-variant/text/28": {
+      "action": "replace",
+      "value": "Phone +383 44 421 621 for heating, ventilation, and filtration in Gjilan."
+    },
+    "ssr-variant/text/29": {
+      "action": "replace",
+      "value": "Call the workshop"
+    },
+    "ssr-variant/text/30": {
+      "action": "replace",
+      "value": "Phone +383 44 421 621 for heating, ventilation, and filtration in Gjilan."
+    },
+    "ssr-variant/text/31": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/32": {
+      "action": "replace",
+      "value": "Pool heat pumps and an 18 kW monoblock heat pump for homes."
+    },
+    "ssr-variant/text/33": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/34": {
+      "action": "replace",
+      "value": "Pool heat pumps and an 18 kW monoblock heat pump for homes."
+    },
+    "ssr-variant/text/35": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/36": {
+      "action": "replace",
+      "value": "Pool heat pumps and an 18 kW monoblock heat pump for homes."
+    },
+    "ssr-variant/text/37": {
+      "action": "replace",
+      "value": "Air-conditioning service"
+    },
+    "ssr-variant/text/38": {
+      "action": "replace",
+      "value": "Service and maintenance of air-conditioning units."
+    },
+    "ssr-variant/text/39": {
+      "action": "replace",
+      "value": "Air-conditioning service"
+    },
+    "ssr-variant/text/40": {
+      "action": "replace",
+      "value": "Service and maintenance of air-conditioning units."
+    },
+    "ssr-variant/text/41": {
+      "action": "replace",
+      "value": "Water filtration"
+    },
+    "ssr-variant/text/42": {
+      "action": "replace",
+      "value": "Water filtration for homes and buildings."
+    },
+    "ssr-variant/text/43": {
+      "action": "replace",
+      "value": "Water filtration"
+    },
+    "ssr-variant/text/44": {
+      "action": "replace",
+      "value": "Water filtration for homes and buildings."
+    },
+    "ssr-variant/text/45": {
+      "action": "replace",
+      "value": "Ventilation"
+    },
+    "ssr-variant/text/46": {
+      "action": "replace",
+      "value": "Ventilation is listed with the air-conditioning service."
+    },
+    "ssr-variant/text/47": {
+      "action": "replace",
+      "value": "Ventilation"
+    },
+    "ssr-variant/text/48": {
+      "action": "replace",
+      "value": "Ventilation is listed with the air-conditioning service."
+    },
+    "ssr-variant/text/49": {
+      "action": "replace",
+      "value": "Heating installations"
+    },
+    "ssr-variant/text/50": {
+      "action": "replace",
+      "value": "Plumbing and heating installations for homes and buildings."
+    },
+    "ssr-variant/text/51": {
+      "action": "replace",
+      "value": "Heating installations"
+    },
+    "ssr-variant/text/52": {
+      "action": "replace",
+      "value": "Plumbing and heating installations for homes and buildings."
+    },
+    "ssr-variant/text/53": {
+      "action": "replace",
+      "value": "Air-conditioning service"
+    },
+    "ssr-variant/text/54": {
+      "action": "remove"
+    },
+    "ssr-variant/text/55": {
+      "action": "remove"
+    },
+    "ssr-variant/text/56": {
+      "action": "remove"
+    },
+    "ssr-variant/text/57": {
+      "action": "replace",
+      "value": "Service and maintenance of air-conditioning units."
+    },
+    "ssr-variant/text/58": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/59": {
+      "action": "replace",
+      "value": "Air-conditioning service"
+    },
+    "ssr-variant/text/60": {
+      "action": "remove"
+    },
+    "ssr-variant/text/61": {
+      "action": "remove"
+    },
+    "ssr-variant/text/62": {
+      "action": "remove"
+    },
+    "ssr-variant/text/63": {
+      "action": "replace",
+      "value": "Service and maintenance of air-conditioning units."
+    },
+    "ssr-variant/text/64": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/65": {
+      "action": "replace",
+      "value": "Air-conditioning service"
+    },
+    "ssr-variant/text/66": {
+      "action": "remove"
+    },
+    "ssr-variant/text/67": {
+      "action": "remove"
+    },
+    "ssr-variant/text/68": {
+      "action": "remove"
+    },
+    "ssr-variant/text/69": {
+      "action": "replace",
+      "value": "Service and maintenance of air-conditioning units."
+    },
+    "ssr-variant/text/70": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/71": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/72": {
+      "action": "remove"
+    },
+    "ssr-variant/text/73": {
+      "action": "remove"
+    },
+    "ssr-variant/text/74": {
+      "action": "remove"
+    },
+    "ssr-variant/text/75": {
+      "action": "replace",
+      "value": "Pool heat pumps and monoblock heat pumps."
+    },
+    "ssr-variant/text/76": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/77": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/78": {
+      "action": "remove"
+    },
+    "ssr-variant/text/79": {
+      "action": "remove"
+    },
+    "ssr-variant/text/80": {
+      "action": "remove"
+    },
+    "ssr-variant/text/81": {
+      "action": "replace",
+      "value": "Pool heat pumps and monoblock heat pumps."
+    },
+    "ssr-variant/text/82": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/83": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/84": {
+      "action": "remove"
+    },
+    "ssr-variant/text/85": {
+      "action": "remove"
+    },
+    "ssr-variant/text/86": {
+      "action": "remove"
+    },
+    "ssr-variant/text/87": {
+      "action": "replace",
+      "value": "Pool heat pumps and monoblock heat pumps."
+    },
+    "ssr-variant/text/88": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/89": {
+      "action": "replace",
+      "value": "Water filtration"
+    },
+    "ssr-variant/text/90": {
+      "action": "remove"
+    },
+    "ssr-variant/text/91": {
+      "action": "remove"
+    },
+    "ssr-variant/text/92": {
+      "action": "remove"
+    },
+    "ssr-variant/text/93": {
+      "action": "replace",
+      "value": "Water filtration for homes and buildings."
+    },
+    "ssr-variant/text/94": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/95": {
+      "action": "replace",
+      "value": "Water filtration"
+    },
+    "ssr-variant/text/96": {
+      "action": "remove"
+    },
+    "ssr-variant/text/97": {
+      "action": "remove"
+    },
+    "ssr-variant/text/98": {
+      "action": "remove"
+    },
+    "ssr-variant/text/99": {
+      "action": "replace",
+      "value": "Water filtration for homes and buildings."
+    },
+    "ssr-variant/text/100": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/101": {
+      "action": "replace",
+      "value": "Water filtration"
+    },
+    "ssr-variant/text/102": {
+      "action": "remove"
+    },
+    "ssr-variant/text/103": {
+      "action": "remove"
+    },
+    "ssr-variant/text/104": {
+      "action": "remove"
+    },
+    "ssr-variant/text/105": {
+      "action": "replace",
+      "value": "Water filtration for homes and buildings."
+    },
+    "ssr-variant/text/106": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/107": {
+      "action": "replace",
+      "value": "Heating and ventilation"
+    },
+    "ssr-variant/text/108": {
+      "action": "remove"
+    },
+    "ssr-variant/text/109": {
+      "action": "remove"
+    },
+    "ssr-variant/text/110": {
+      "action": "remove"
+    },
+    "ssr-variant/text/112": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/113": {
+      "action": "replace",
+      "value": "Heating and ventilation"
+    },
+    "ssr-variant/text/114": {
+      "action": "remove"
+    },
+    "ssr-variant/text/115": {
+      "action": "remove"
+    },
+    "ssr-variant/text/116": {
+      "action": "remove"
+    },
+    "ssr-variant/text/118": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/119": {
+      "action": "replace",
+      "value": "Heating and ventilation"
+    },
+    "ssr-variant/text/120": {
+      "action": "remove"
+    },
+    "ssr-variant/text/121": {
+      "action": "remove"
+    },
+    "ssr-variant/text/122": {
+      "action": "remove"
+    },
+    "ssr-variant/text/124": {
+      "action": "replace",
+      "value": "Call"
+    },
+    "ssr-variant/text/126": {
+      "action": "replace",
+      "value": "Gjilan workshop"
+    },
+    "ssr-variant/text/128": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/129": {
+      "action": "remove"
+    },
+    "ssr-variant/text/130": {
+      "action": "replace",
+      "value": "Gjilan workshop"
+    },
+    "ssr-variant/text/132": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/133": {
+      "action": "remove"
+    },
+    "ssr-variant/text/135": {
+      "action": "replace",
+      "value": "Gjilan workshop"
+    },
+    "ssr-variant/text/137": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/138": {
+      "action": "remove"
+    },
+    "ssr-variant/text/139": {
+      "action": "replace",
+      "value": "Heating and ventilation in Gjilan"
+    },
+    "ssr-variant/text/140": {
+      "action": "replace",
+      "value": "Heat pumps, air-conditioning service, and water filtration."
+    },
+    "ssr-variant/text/141": {
+      "action": "replace",
+      "value": "Heating and ventilation in Gjilan"
+    },
+    "ssr-variant/text/142": {
+      "action": "replace",
+      "value": "Heat pumps, air-conditioning service, and water filtration."
+    },
+    "ssr-variant/text/143": {
+      "action": "replace",
+      "value": "Heating and ventilation in Gjilan"
+    },
+    "ssr-variant/text/144": {
+      "action": "replace",
+      "value": "Heat pumps, air-conditioning service, and water filtration."
+    },
+    "ssr-variant/text/145": {
+      "action": "replace",
+      "value": "Heat pumps"
+    },
+    "ssr-variant/text/146": {
+      "action": "replace",
+      "value": "Pool heat pumps, for a longer season with efficient electricity use."
+    },
+    "ssr-variant/text/147": {
+      "action": "replace",
+      "value": "Ventilation"
+    },
+    "ssr-variant/text/148": {
+      "action": "replace",
+      "value": "Ventilation and water filtration."
+    },
+    "ssr-variant/text/149": {
+      "action": "replace",
+      "value": "Air-conditioning"
+    },
+    "ssr-variant/text/150": {
+      "action": "replace",
+      "value": "Service and maintenance of air-conditioning units."
+    },
+    "ssr-variant/text/151": {
+      "action": "replace",
+      "value": "Monoblock 18 kW"
+    },
+    "ssr-variant/text/152": {
+      "action": "replace",
+      "value": "Monoblock heat pump, 18 kW, for homes."
+    },
+    "ssr-variant/text/153": {
+      "action": "remove"
+    },
+    "ssr-variant/text/154": {
+      "action": "remove"
+    },
+    "ssr-variant/text/156": {
+      "action": "remove"
+    },
+    "ssr-variant/text/157": {
+      "action": "remove"
+    },
+    "ssr-variant/text/159": {
+      "action": "remove"
+    },
+    "ssr-variant/text/160": {
+      "action": "remove"
+    },
+    "ssr-variant/text/162": {
+      "action": "remove"
+    },
+    "ssr-variant/text/163": {
+      "action": "remove"
+    },
+    "ssr-variant/text/165": {
+      "action": "remove"
+    },
+    "ssr-variant/text/166": {
+      "action": "remove"
+    },
+    "ssr-variant/text/168": {
+      "action": "remove"
+    },
+    "ssr-variant/text/169": {
+      "action": "remove"
+    },
+    "ssr-variant/text/171": {
+      "action": "replace",
+      "value": "Klimatizimi, Gjilan"
+    },
+    "ssr-variant/text/173": {
+      "action": "replace",
+      "value": "Call Klimatizimi"
+    },
+    "ssr-variant/text/174": {
+      "action": "replace",
+      "value": "Phone +383 44 421 621. Email klimatizimi1@gmail.com."
+    },
+    "ssr-variant/text/182": {
+      "action": "replace",
+      "value": "Klimatizimi, Gjilan"
+    },
+    "ssr-variant/text/184": {
+      "action": "replace",
+      "value": "Call Klimatizimi"
+    },
+    "ssr-variant/text/185": {
+      "action": "replace",
+      "value": "Phone +383 44 421 621. Email klimatizimi1@gmail.com."
+    },
+    "ssr-variant/text/193": {
+      "action": "replace",
+      "value": "Klimatizimi, Gjilan"
+    },
+    "ssr-variant/text/195": {
+      "action": "replace",
+      "value": "Call Klimatizimi"
+    },
+    "ssr-variant/text/196": {
+      "action": "replace",
+      "value": "Phone +383 44 421 621. Email klimatizimi1@gmail.com."
+    },
+    "framer-lll9qr/text/0": {
+      "action": "replace",
+      "value": "Heating and ventilation in Gjilan."
+    },
+    "framer-lll9qr/text/1": {
+      "action": "replace",
+      "value": "Ventilation, water filtration, and heat pumps for homes and buildings."
+    },
+    "framer-h6o080/text/0": {
+      "action": "replace",
+      "value": "Call Klimatizimi in Gjilan for heating, ventilation, and water filtration."
+    },
+    "framer-atbboe/text/0": {
+      "action": "replace",
+      "value": "Heating, ventilation, and water filtration"
+    },
+    "framer-1manzs/text/0": {
+      "action": "remove"
+    },
+    "framer-C3w8o/text/0": {
+      "action": "replace",
+      "value": "Heating and ventilation in Gjilan"
+    },
+    "framer-C3w8o/text/12": {
+      "action": "replace",
+      "value": "Heating and ventilation in Gjilan"
+    },
+    "framer-C3w8o/text/24": {
+      "action": "replace",
+      "value": "Heating and ventilation in Gjilan"
+    },
+    "framer-C3w8o/text/6": {
+      "action": "replace",
+      "value": "+383 44 421 621"
+    },
+    "framer-C3w8o/text/18": {
+      "action": "replace",
+      "value": "+383 44 421 621"
+    },
+    "framer-C3w8o/text/30": {
+      "action": "replace",
+      "value": "+383 44 421 621"
+    }
+  }
+}
