@@ -1,0 +1,247 @@
+{
+  "schema": "display_overlay_v1",
+  "template": "C:\\Users\\ardid\\OneDrive\\Desktop\\work\\builder\\Scrapper\\sites\\10. Marketing & Creative\\Site-Printo-Webflow-HTML5-Website-Template",
+  "items": {
+    "page/text/0": {
+      "action": "replace",
+      "value": "Niki Design Studio"
+    },
+    "section/text/10": {
+      "action": "replace",
+      "value": "Polos, towels, and tees with a logo stitched on."
+    },
+    "section/text/21": {
+      "action": "replace",
+      "value": "How it goes"
+    },
+    "section/text/25": {
+      "action": "replace",
+      "value": "We follow up with a quote from the studio in Gjakov\u00eb."
+    },
+    "section/text/26": {
+      "action": "replace",
+      "value": "3. We make it here"
+    },
+    "section/text/27": {
+      "action": "replace",
+      "value": "Embroidery, print, patches, lanyards, lettering, and stamps, made at the studio."
+    },
+    "section/text/28": {
+      "action": "replace",
+      "value": "4. Collect it in Gjakov\u00eb"
+    },
+    "section/text/29": {
+      "action": "replace",
+      "value": "Collect it at 54, Mazllom Lakuci."
+    },
+    "section/text/34": {
+      "action": "replace",
+      "value": "Polos, towels, T-shirts, patches, lanyards, and stamps."
+    },
+    "section/text/41": {
+      "action": "remove"
+    },
+    "section/text/44": {
+      "action": "remove"
+    },
+    "section/text/56": {
+      "action": "remove"
+    },
+    "section/text/77": {
+      "action": "replace",
+      "value": "Niki Design Studio"
+    },
+    "section/text/0": {
+      "action": "replace",
+      "value": "Custom printing and embroidery in Gjakov\u00eb."
+    },
+    "section/text/1": {
+      "action": "replace",
+      "value": "Print, embroidery, and stamp studio in Gjakov\u00eb. +383 49 270 812 \u00b7 info@nikidesignstudio.com"
+    },
+    "section/text/2": {
+      "action": "remove"
+    },
+    "section/text/3": {
+      "action": "remove"
+    },
+    "section/text/6": {
+      "action": "remove"
+    },
+    "section/text/7": {
+      "action": "replace",
+      "value": "Embroidery, print, and stamps"
+    },
+    "section/text/8": {
+      "action": "replace",
+      "value": "Logo embroidery, T-shirt printing, patches, lanyards, vehicle lettering, and stamps."
+    },
+    "section/text/9": {
+      "action": "replace",
+      "value": "Logo embroidery"
+    },
+    "section/text/11": {
+      "action": "replace",
+      "value": "T-shirt printing"
+    },
+    "section/text/12": {
+      "action": "replace",
+      "value": "Screen-printed T-shirts for local businesses."
+    },
+    "section/text/13": {
+      "action": "replace",
+      "value": "Patches and lanyards"
+    },
+    "section/text/14": {
+      "action": "replace",
+      "value": "Woven patches and lanyards with your logo."
+    },
+    "section/text/15": {
+      "action": "replace",
+      "value": "Vehicle lettering and stamps"
+    },
+    "section/text/16": {
+      "action": "replace",
+      "value": "Lettering on vehicle doors, and stamps for local businesses."
+    },
+    "section/text/17": {
+      "action": "replace",
+      "value": "Send the logo, get a quote"
+    },
+    "section/text/18": {
+      "action": "replace",
+      "value": "The studio is at 54, Mazllom Lakuci, Gjakov\u00eb."
+    },
+    "section/text/22": {
+      "action": "replace",
+      "value": "1. Send the logo"
+    },
+    "section/text/23": {
+      "action": "replace",
+      "value": "Tell us the piece: a polo, a towel, a tee, a patch, a lanyard, or a vehicle door."
+    },
+    "section/text/24": {
+      "action": "replace",
+      "value": "2. Get a quote"
+    },
+    "section/text/30": {
+      "action": "replace",
+      "value": "Niki Design Studio"
+    },
+    "section/text/31": {
+      "action": "replace",
+      "value": "Studio in Gjakov\u00eb. +383 49 270 812."
+    },
+    "section/text/33": {
+      "action": "replace",
+      "value": "Logo embroidery"
+    },
+    "section/text/35": {
+      "action": "remove"
+    },
+    "section/text/36": {
+      "action": "remove"
+    },
+    "section/text/37": {
+      "action": "remove"
+    },
+    "section/text/38": {
+      "action": "remove"
+    },
+    "section/text/39": {
+      "action": "remove"
+    },
+    "section/text/40": {
+      "action": "remove"
+    },
+    "section/text/42": {
+      "action": "remove"
+    },
+    "section/text/43": {
+      "action": "remove"
+    },
+    "section/text/45": {
+      "action": "remove"
+    },
+    "section/text/46": {
+      "action": "remove"
+    },
+    "section/text/48": {
+      "action": "remove"
+    },
+    "section/text/49": {
+      "action": "remove"
+    },
+    "section/text/51": {
+      "action": "remove"
+    },
+    "section/text/52": {
+      "action": "remove"
+    },
+    "section/text/54": {
+      "action": "remove"
+    },
+    "section/text/55": {
+      "action": "remove"
+    },
+    "section/text/57": {
+      "action": "remove"
+    },
+    "section/text/58": {
+      "action": "replace",
+      "value": "One studio in Gjakov\u00eb"
+    },
+    "section/text/59": {
+      "action": "replace",
+      "value": "Print, embroidery, and stamps at 54, Mazllom Lakuci."
+    },
+    "section/text/60": {
+      "action": "replace",
+      "value": "The same work, as objects"
+    },
+    "section/text/61": {
+      "action": "replace",
+      "value": "Polos, towels, T-shirts, patches, lanyards, and stamps."
+    },
+    "section/text/62": {
+      "action": "replace",
+      "value": "A direct line"
+    },
+    "section/text/63": {
+      "action": "replace",
+      "value": "+383 49 270 812 and info@nikidesignstudio.com."
+    },
+    "section/text/64": {
+      "action": "replace",
+      "value": "Start a print or stamp job"
+    },
+    "section/text/65": {
+      "action": "replace",
+      "value": "Call +383 49 270 812 or write info@nikidesignstudio.com."
+    },
+    "section/text/68": {
+      "action": "replace",
+      "value": "54, Mazllom Lakuci, Gjakov\u00eb"
+    },
+    "section-ribbon/text/0": {
+      "action": "replace",
+      "value": "In Gjakov\u00eb"
+    },
+    "section-ribbon/text/1": {
+      "action": "replace",
+      "value": "One studio"
+    },
+    "section-ribbon/text/2": {
+      "action": "replace",
+      "value": "Stamps"
+    },
+    "section-ribbon/text/3": {
+      "action": "replace",
+      "value": "Print and embroidery"
+    },
+    "section/text/72": {
+      "action": "replace",
+      "value": "info@nikidesignstudio.com"
+    }
+  }
+}
